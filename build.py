@@ -31,7 +31,7 @@ MS_DISCLOSURE = (
 
 # 3. False while the site is only on the github.io address: pages carry
 #    noindex and no CNAME is written. Flip to True at the DNS cutover.
-LIVE_ON_DOMAIN = False
+LIVE_ON_DOMAIN = True
 
 # Optional. A PO Box only, never a street address. Empty = not shown.
 MAILING_ADDRESS = ""
