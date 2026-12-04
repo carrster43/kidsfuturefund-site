@@ -27,3 +27,9 @@ build overwrites it.
     python3 make_assets.py "/path/to/emblem.png"
 
 rebuilds everything in `assets/` from the square brand emblem.
+
+## Google Search Console
+
+`googlefabe98d4f9c52643.html` proves ownership of `https://kidsfuturefund.org/` to Google Search
+Console. Do not delete it: the property loses verification if the file goes away. `build.py` does
+not touch it.
